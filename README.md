@@ -1,103 +1,157 @@
-# Task 1 · Basic Network Scanning with Nmap
+# Security Analyst Internship Project
+
+> **Oasis Infobyte** · Security Analyst Internship Programme
+
+![Status](https://img.shields.io/badge/status-in%20progress-blue)
+![Internship](https://img.shields.io/badge/internship-Oasis%20Infobyte-4A90D9)
+![Duration](https://img.shields.io/badge/duration-1%20month-lightgrey)
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Internship Details](#internship-details)
+- [Objectives](#objectives)
+- [Tasks](#tasks)
+- [Tools & Technologies](#tools--technologies)
+- [Project Structure](#project-structure)
+- [Getting Started](#getting-started)
+- [Deliverables](#deliverables)
+- [Acknowledgements](#acknowledgements)
+- [Author](#author)
+- [Disclaimer](#disclaimer)
+
+---
 
 ## Overview
-This project documents a basic network scan of a **local virtual machine that I own**, using Nmap to identify open ports, running services, and the operating system, followed by a security analysis of each finding.
 
-## What is Nmap?
-Nmap ("Network Mapper") is a free, open-source tool for network discovery and security auditing. It sends specially crafted packets to a target and analyses the responses to determine:
+This repository contains the work completed as part of my **Security Analyst Internship** with **Oasis Infobyte**. The internship is a one-month learning opportunity focused on orientation, building new skills, and deepening conceptual understanding through hands-on application.
 
-- which hosts are up
-- which ports are open, closed, or filtered
-- what services and versions are listening on those ports
-- which operating system the host is likely running
+Each task in this project is documented, reproducible, and aligned with the learning goals of the programme.
 
-## Why Network Scanning Matters
-- **Visibility:** you can't protect services you don't know are running.
-- **Attack surface reduction:** every open port is a potential entry point. Finding unneeded ones lets you close them.
-- **Vulnerability management:** version detection reveals outdated software that may have known CVEs.
-- **Compliance and auditing:** regular scans verify that firewall rules and configurations match policy.
-- **Attacker's-eye view:** attackers scan first. Defenders should see what they see.
+---
 
-## Ethical Use Guidelines
-- Only scan systems **you own** or have **explicit written permission** to scan.
-- Unauthorised scanning may violate laws (e.g. the Computer Fraud and Abuse Act in the US, the Computer Misuse Act in the UK, and equivalent laws elsewhere, including South Africa's Cybercrimes Act).
-- Use an isolated lab (a local VM on a host-only or NAT network) for practice.
-- Never scan production, school, workplace, ISP, or third-party systems without authorisation.
-- Scan responsibly: avoid aggressive timing options that could disrupt services.
-- Report any vulnerabilities you discover responsibly.
+## Internship Details
 
-**This project scanned only my own VM on a private virtual network.**
+| Field                  | Details                                      |
+| ---------------------- | -------------------------------------------- |
+| **Intern**             | Liyanda Tonisi                               |
+| **Organisation**       | Oasis Infobyte                               |
+| **Role**               | Security Analyst Intern                      |
+| **Duration**           | 1 Month                                      |
+| **Offer Letter Date**  | 05 November 2026                             |
+| **Reference Number**   | OIB/N2/IP4987                                |
+| **Website**            | [www.oasisinfobyte.com](https://www.oasisinfobyte.com) |
+| **Contact**            | contact@oasisinfobyte.in                     |
 
-## Lab Setup
-| Item | Value |
-|------|-------|
-| Scanner | Kali Linux VM (Nmap pre-installed) or host machine |
-| Target | `<Ubuntu/Metasploitable/other VM>` |
-| Target IP | `<fill in, e.g. 192.168.56.101>` |
-| Network mode | Host-only / NAT Network (isolated) |
-| Date of scan | `<fill in>` |
+---
 
-Find the target IP by running `ip a` (Linux) or `ipconfig` (Windows) inside the target VM.
+## Objectives
 
-## Installing Nmap
+- Apply cybersecurity concepts through practical, hands-on work.
+- Develop professional skills in security analysis and assessment.
+- Document findings clearly, accurately, and professionally.
+- Complete all assigned work to the best of my ability, within lawful and reasonable direction.
 
-### Kali Linux
-Nmap is pre-installed. Verify with:
-```bash
-nmap --version
+---
+
+## Tasks
+
+The following tasks will be accomplished during the internship. Progress is tracked below.
+
+- [ ] **Task 1: [Task Title]**
+  [Brief description of the objective and expected outcome.]
+
+- [ ] **Task 2: [Task Title]**
+  [Brief description of the objective and expected outcome.]
+
+- [ ] **Task 3: [Task Title]**
+  [Brief description of the objective and expected outcome.]
+
+- [ ] **Task 4: [Task Title]**
+  [Brief description of the objective and expected outcome.]
+
+> Replace the placeholders above with your assigned tasks, and tick each box (`- [x]`) as you complete it.
+
+---
+
+## Tools & Technologies
+
+| Category              | Tools                         |
+| --------------------- | ----------------------------- |
+| Languages             | [e.g. Python, Bash]           |
+| Security Tools        | [e.g. Nmap, Wireshark]        |
+| Operating Systems     | [e.g. Kali Linux, Windows]    |
+| Documentation         | Markdown, Git, GitHub         |
+
+---
+
+## Project Structure
+
 ```
-
-### Ubuntu / Debian
-```bash
-sudo apt update
-sudo apt install nmap -y
-nmap --version
-```
-
-### Fedora / RHEL
-```bash
-sudo dnf install nmap -y
-```
-
-### macOS (Homebrew)
-```bash
-brew install nmap
-```
-
-### Windows
-1. Download the installer from https://nmap.org/download.html
-2. Run the `.exe` installer (it also installs Npcap, which is required).
-3. Open PowerShell and run `nmap --version`.
-
-### Setting up the VM
-1. Install VirtualBox: https://www.virtualbox.org
-2. Download the Kali VirtualBox image from https://www.kali.org/get-kali/
-3. Import it (File → Import Appliance), then start it.
-4. Set the network adapter to Host-only or NAT Network so the lab stays isolated.
-
-## Commands Run
-```bash
-nmap <target-ip>          # 1. Basic scan (top 1000 TCP ports)
-nmap -sV <target-ip>      # 2. Service/version detection
-sudo nmap -O <target-ip>  # 3. OS detection (needs root)
-```
-
-| Flag | Meaning |
-|------|---------|
-| *(none)* | Default scan of the 1000 most common TCP ports |
-| `-sV` | Probe open ports to determine service name and version |
-| `-O` | Attempt OS fingerprinting via TCP/IP stack behaviour |
-
-
-## Findings
-Full results and per-port security analysis will be in [`nmap_scan_results.txt`](nmap_scan_results.txt).
-
-## Repository Structure
-```
+.
 ├── README.md
+├── task-1/
+│   ├── README.md
+│   └── ...
+├── task-2/
+│   ├── README.md
+│   └── ...
+├── task-3/
+├── task-4/
+└── reports/
 ```
 
-## References
-- Nmap documentation: https://nmap.org/docs.html
-- Nmap reference guide: https://nmap.org/book/man.html
-- Kali Linux: https://www.kali.org/get-kali/
+---
+
+## Getting Started
+
+### Prerequisites
+
+- [List required software, tools, or environments]
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/<your-username>/<repository-name>.git
+
+# Navigate into the project directory
+cd <repository-name>
+```
+
+### Usage
+
+Each task folder contains its own documentation with instructions for running or reproducing the work.
+
+---
+
+## Deliverables
+
+- Source code and scripts for each task
+- Written reports and findings
+- Supporting documentation and screenshots
+- Final internship summary
+
+---
+
+## Acknowledgements
+
+Sincere thanks to **Oasis Infobyte** and the Program Coordinator for the opportunity to take part in this internship and for the guidance provided throughout the programme.
+
+---
+
+## Author
+
+**Liyanda Tonisi**
+Security Analyst Intern, Oasis Infobyte
+
+- GitHub: [@LiyandasGitH](https://github.com/LiyandasGitH)
+- LinkedIn: [Liyanda Tonisi](https://linkedin.com/in/liyanda-tonisi-926862291)
+
+---
+
+## Disclaimer
+
+This project was produced for educational purposes as part of an internship programme. All security testing was, and must be, performed only in authorised, lawful environments. The author accepts no responsibility for misuse of the information or tools contained in this repository.
