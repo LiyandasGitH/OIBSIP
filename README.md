@@ -60,19 +60,19 @@ Each task in this project is documented, reproducible, and aligned with the lear
 
 The following tasks will be accomplished during the internship. Progress is tracked below.
 
-- [ ] **Task 1: [Task Title]**
+- [ ] **Task 1: [Basic Network Scanning with Nmap]**
   [Brief description of the objective and expected outcome.]
 
-- [ ] **Task 2: [Task Title]**
+- [ ] **Task 2: [Basic Firewall Configuration with UFW]**
   [Brief description of the objective and expected outcome.]
 
-- [ ] **Task 3: [Task Title]**
+- [ ] **Task 3: [SQL Injection on DVWA (Low Security)
+  ]**
   [Brief description of the objective and expected outcome.]
 
-- [ ] **Task 4: [Task Title]**
+- [ ] **Task 4: [Research Report: Common Network Security Threats]**
   [Brief description of the objective and expected outcome.]
 
-> Replace the placeholders above with your assigned tasks, and tick each box (`- [x]`) as you complete it.
 
 ---
 
