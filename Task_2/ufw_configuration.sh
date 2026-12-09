@@ -35,7 +35,7 @@ ufw default allow outgoing
 # (a) Block a specific IP range FIRST so it can never reach allowed services.
 #     203.0.113.0/24 is a reserved documentation range (TEST-NET-3); replace it
 #     with a range you actually want to block.
-ufw insert 1 deny from 203.0.113.0/24 comment 'Block untrusted IP range'
+ufw deny from 203.0.113.0/24 comment 'Block untrusted IP range'
 
 # (b) Allow SSH (22/tcp) so remote administration keeps working.
 #     Added BEFORE enabling the firewall to avoid locking yourself out.
