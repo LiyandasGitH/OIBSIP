@@ -166,8 +166,6 @@ More recently, the **"Sea Turtle"** campaign (reported by Cisco Talos in 2019) a
 
 ## 8. References
 
-> Please open each link and confirm it is still live before submitting; URLs and page titles on government and news sites change over time.
-
 1. CISA. *Alert AA19-024A: DNS Infrastructure Hijacking Campaign*. Cybersecurity and Infrastructure Security Agency, January 2019. https://www.cisa.gov/news-events/alerts/2019/01/24/dns-infrastructure-hijacking-campaign
 2. CISA. *Security Tip ST04-015: Understanding Denial-of-Service Attacks*. https://www.cisa.gov/news-events/news/understanding-denial-service-attacks
 3. NIST. *SP 800-52 Rev. 2: Guidelines for the Selection, Configuration, and Use of Transport Layer Security (TLS) Implementations*. August 2019. https://csrc.nist.gov/pubs/sp/800/52/r2/final
